@@ -1,0 +1,31 @@
+<html>
+<head>
+<title> THE PROJECT </title>
+</head>
+<body>
+<table border="3" bordercolor="blue">
+<tr> 
+<th> S.No</th>
+<th> Counry </th>
+<th> Flag> </th>
+</tr>
+<tr> 
+<td bgcolor="red"><center>1</center> </td>
+<td bgcolor="red"><center>india</center>   </td>
+<td> <center> <img src= "https://img.etimg.com/thumb/width-420,height-315,imgsize-11438,resizemode-75,msid-102726945/news/new-updates/independence-day-2023-heres-what-you-need-to-know-about-history-significance-of-indian-flag/har-ghar-tiranga-abhiyan-2-0-commences-tricolour-available-at-post-offices-and-online-at-rs-25.jpg" heigth="40" width="40"> </td>
+<tr>
+<td bgcolor="yellow"><center>2</center> </td>
+<td bgcolor="yellow"><center> China </center></td>
+<td> <img src ="https://static.vecteezy.com/system/resources/thumbnails/015/309/682/small_2x/china-waving-flag-realistic-transparent-background-free-png.png"height="50" width="50"> </td>
+<tr>
+<td bgcolor="green"><center>3</center> </td>
+<td bgcolor="green"><center> japan </td>
+<td> <img src ="https://media.gettyimages.com/id/1146514452/video/japan-flag.jpg?s=640x640&k=20&c=71DOR08k-d7g7hLxiWkBfK2ZBC51KTivxUMstujW_a8=" height="50" width="50"> </td>
+<tr>
+<td bgcolor="pinkr̥"><center>4</center> </td>
+<td bgcolor="pink"><center> Dubai </center> </td>
+<td> <img src ="https://media.istockphoto.com/id/889755336/vector/flag-of-united-arab-emirates-vector-illustration.jpg?s=612x612&w=0&k=20&c=Z4-CmaKzF-4jvot-zPR9gkGp4bptpiv0cyAG4UtD9VQ=" heigt="50" width="50"></td>
+
+
+</body>
+</html>
